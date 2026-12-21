@@ -6,7 +6,7 @@
     <PackageVersion Include="BB84.Extensions" Version="6.0.1217" />
     <PackageVersion Include="BB84.Notifications" Version="5.0.1118" />
     <PackageVersion Include="DotNetProjects.Extended.Wpf.Toolkit" Version="5.0.129" />
-    <PackageVersion Include="FluentAssertions" Version="8.11.0" />
+    <PackageVersion Include="FluentAssertions" Version="8.12.1" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
     <PackageVersion Include="Microsoft.OpenApi" Version="3.11.1" />
     <PackageVersion Include="Moq" Version="4.21.0" />
